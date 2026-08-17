@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  List of all previewable drawables for Nova, Lawnchair & Smart Launcher Pickers
+-->
+<resources>
+    <version>1</version>
+
+    <category title="Google">
+        <item drawable="chrome" />
+        <item drawable="gmail" />
+        <item drawable="maps" />
+        <item drawable="youtube" />
+        <item drawable="drive" />
+        <item drawable="photos" />
+        <item drawable="playstore" />
+        <item drawable="messages" />
+        <item drawable="calendar" />
+        <item drawable="keep" />
+        <item drawable="meet" />
+    </category>
+
+    <category title="Samsung">
+        <item drawable="sec_clock" />
+        <item drawable="sec_gallery" />
+        <item drawable="sec_myfiles" />
+        <item drawable="sec_camera" />
+        <item drawable="sec_settings" />
+        <item drawable="sec_notes" />
+        <item drawable="sec_calculator" />
+        <item drawable="sec_internet" />
+        <item drawable="sec_phone" />
+        <item drawable="sec_messages" />
+        <item drawable="sec_smartthings" />
+    </category>
+
+    <category title="Social">
+        <item drawable="telegram" />
+        <item drawable="whatsapp" />
+        <item drawable="instagram" />
+        <item drawable="twitter" />
+        <item drawable="discord" />
+        <item drawable="tiktok" />
+        <item drawable="facebook" />
+        <item drawable="linkedin" />
+        <item drawable="pinterest" />
+        <item drawable="reddit" />
+    </category>
+
+    <category title="Media">
+        <item drawable="spotify" />
+        <item drawable="netflix" />
+        <item drawable="twitch" />
+    </category>
+
+    <category title="System">
+        <item drawable="dialer" />
+        <item drawable="contacts" />
+        <item drawable="camera" />
+        <item drawable="clock" />
+    </category>
+
+    <category title="Utilities">
+        <item drawable="google_files" />
+        <item drawable="calculator" />
+        <item drawable="github" />
+        <item drawable="slack" />
+    </category>
+</resources>

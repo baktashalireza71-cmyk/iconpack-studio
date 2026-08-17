@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Adaptive Icon Pack</string>
+    <string name="theme_title">Adaptive Studio Theme</string>
+    <string name="icon_pack_version">1.0.0</string>
+    <string name="icon_request_email">dev@example.com</string>
+</resources>

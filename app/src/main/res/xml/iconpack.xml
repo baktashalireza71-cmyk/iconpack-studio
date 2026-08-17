@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="icon_pack" translatable="false">
+        <item>chrome</item>
+        <item>gmail</item>
+        <item>maps</item>
+        <item>youtube</item>
+        <item>drive</item>
+        <item>photos</item>
+        <item>playstore</item>
+        <item>messages</item>
+        <item>calendar</item>
+        <item>keep</item>
+        <item>meet</item>
+        <item>sec_clock</item>
+        <item>sec_gallery</item>
+        <item>sec_myfiles</item>
+        <item>sec_camera</item>
+        <item>sec_settings</item>
+        <item>sec_notes</item>
+        <item>sec_calculator</item>
+        <item>sec_internet</item>
+        <item>sec_phone</item>
+        <item>sec_messages</item>
+        <item>sec_smartthings</item>
+        <item>telegram</item>
+        <item>whatsapp</item>
+        <item>instagram</item>
+        <item>twitter</item>
+        <item>discord</item>
+        <item>tiktok</item>
+        <item>facebook</item>
+        <item>linkedin</item>
+        <item>pinterest</item>
+        <item>spotify</item>
+        <item>netflix</item>
+        <item>reddit</item>
+        <item>twitch</item>
+        <item>dialer</item>
+        <item>contacts</item>
+        <item>camera</item>
+        <item>google_files</item>
+        <item>calculator</item>
+        <item>clock</item>
+        <item>github</item>
+        <item>slack</item>
+    </string-array>
+</resources>
