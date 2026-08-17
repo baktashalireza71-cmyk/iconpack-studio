@@ -13,7 +13,7 @@ object IconRepository {
         IconDataModel("chrome", "Google Chrome", "chrome", "Google", "ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}"),
         IconDataModel("gmail", "Gmail", "gmail", "Google", "ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}"),
         IconDataModel("maps", "Google Maps", "maps", "Google", "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}"),
-        IconDataModel("youtube", "YouTube", "youtube", "Google", "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}"),
+        IconDataModel("youtube", "YouTube", "youtube", "Google", "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell\$HomeActivity}"),
         IconDataModel("drive", "Google Drive", "drive", "Google", "ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity}"),
         IconDataModel("photos", "Google Photos", "photos", "Google", "ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}"),
         IconDataModel("playstore", "Google Play Store", "playstore", "Google", "ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}"),

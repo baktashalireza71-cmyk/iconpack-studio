@@ -58,7 +58,7 @@ fun GuideScreen() {
 }
 
 @Composable
-fun GuideCard(title: String, steps: listOf<String>) {
+fun GuideCard(title: String, steps: List<String>) {
     Card(modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(16.dp)) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(title, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
