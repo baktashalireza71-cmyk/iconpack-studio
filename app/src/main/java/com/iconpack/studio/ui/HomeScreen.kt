@@ -15,6 +15,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.foundation.Image
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -128,7 +130,19 @@ fun IconGridItem(icon: IconDataModel, onClick: () -> Unit) {
                 .background(MaterialTheme.colorScheme.surfaceVariant),
             contentAlignment = Alignment.Center
         ) {
-            Text(icon.name.take(1), fontWeight = FontWeight.Bold, fontSize = 22.sp)
+            val context = LocalContext.current
+            val resId = remember(icon.drawableName) {
+                context.resources.getIdentifier(icon.drawableName, "drawable", context.packageName)
+            }
+            if (resId != 0) {
+                Image(
+                    painter = painterResource(id = resId),
+                    contentDescription = icon.name,
+                    modifier = Modifier.size(40.dp)
+                )
+            } else {
+                Text(icon.name.take(1), fontWeight = FontWeight.Bold, fontSize = 22.sp)
+            }
         }
         Spacer(modifier = Modifier.height(6.dp))
         Text(
